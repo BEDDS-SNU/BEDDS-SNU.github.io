@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>News · BEDDS Lab</title>
+  <link rel="stylesheet" href="site_styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="wordmark">BEDDS Lab</a>
+    <nav class="nav-left">
+      <div class="nav-item">
+        <button class="nav-trigger">People <span class="caret">▾</span></button>
+        <div class="dropdown">
+          <a href="members.html">Members</a>
+          <a href="alumni.html">Alumni</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <button class="nav-trigger">Info <span class="caret">▾</span></button>
+        <div class="dropdown">
+          <a href="publications.html">Publications</a>
+          <a href="news.html">News</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page">
+    <h1 class="page-title">News</h1>
+
+    <div class="news-toolbar">
+      <button class="toolbar-btn" id="expand-all">Expand all</button>
+      <span class="toolbar-divider"></span>
+      <button class="toolbar-btn" id="collapse-all">Collapse all</button>
+    </div>
+
+    <!-- ========================================================
+         Each <details class="year-block"> = one year.
+         Add the `open` attribute to expand by default.
+         Inside each year, copy a `<div class="news-item">` block
+         per entry. Photo is optional.
+         ======================================================== -->
+
+    <details class="year-block" open>
+      <summary class="year-summary">
+        <span class="caret-ind">▸</span>
+        <span class="year-label">2026</span>
+        <span class="year-count">1 entry</span>
+      </summary>
+      <div class="year-entries">
+
+        <div class="news-item">
+          <div class="news-date">May 29, 2026</div>
+          <p class="news-text">The BEDDS Lab @ SNU College of Pharmacy website is officially open.</p>
+        </div>
+
+      </div>
+    </details>
+
+    <details class="year-block">
+      <summary class="year-summary">
+        <span class="caret-ind">▸</span>
+        <span class="year-label">2023</span>
+        <span class="year-count">1 entry</span>
+      </summary>
+      <div class="year-entries">
+
+        <div class="news-item">
+          <div class="news-date">Sep 1, 2023</div>
+          <p class="news-text">The BEDDS Lab opens at the SNU College of Pharmacy.</p>
+        </div>
+
+      </div>
+    </details>
+
+  </main>
+
+  <script>
+    const allBlocks = document.querySelectorAll('.year-block');
+    document.getElementById('expand-all').addEventListener('click', () => {
+      allBlocks.forEach(d => d.open = true);
+    });
+    document.getElementById('collapse-all').addEventListener('click', () => {
+      allBlocks.forEach(d => d.open = false);
+    });
+  </script>
+</body>
+</html>

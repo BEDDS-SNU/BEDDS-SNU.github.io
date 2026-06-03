@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact · BEDDS Lab</title>
+  <link rel="stylesheet" href="site_styles.css" />
+  <style>
+    /* ============================================================
+       Contact page — local styles
+       ============================================================ */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(280px, 380px) 1fr;
+      gap: 56px;
+      align-items: start;
+    }
+
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .contact-row {
+      padding: 22px 0;
+      border-top: 1px solid var(--color-hairline);
+    }
+    .contact-row:first-child { border-top: 0; padding-top: 4px; }
+    .contact-row:last-child { border-bottom: 1px solid var(--color-hairline); }
+
+    .contact-label {
+      display: block;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      font-size: 10px;
+      font-weight: 600;
+      color: var(--color-steel);
+      margin-bottom: 10px;
+    }
+
+    .contact-value {
+      font-size: 13.5px;
+      line-height: 1.6;
+      color: var(--color-charcoal);
+    }
+    .contact-value .mono {
+      font-family: var(--font-mono);
+      font-size: 13px;
+    }
+    .contact-value a {
+      color: var(--color-charcoal);
+      border-bottom: 1px solid transparent;
+      transition: color 120ms ease, border-color 120ms ease;
+    }
+    .contact-value a:hover {
+      color: var(--color-primary);
+      border-bottom-color: var(--color-primary);
+    }
+
+    .contact-sub {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      color: var(--color-stone);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-right: 8px;
+      min-width: 44px;
+    }
+
+    .contact-line {
+      display: flex;
+      align-items: baseline;
+      gap: 4px;
+      padding: 2px 0;
+    }
+
+    /* External link buttons */
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 4px;
+    }
+    .link-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 12px;
+      border: 1px solid var(--color-hairline);
+      border-radius: 4px;
+      background: #fff;
+      color: var(--color-charcoal);
+      font-size: 12px;
+      font-weight: 500;
+      transition: border-color 120ms ease, color 120ms ease, background 120ms ease;
+    }
+    .link-pill:hover {
+      border-color: var(--color-primary);
+      color: var(--color-primary);
+      background: #fff;
+    }
+    .link-pill .pill-arrow {
+      font-size: 11px;
+      color: var(--color-stone);
+      transition: transform 120ms ease, color 120ms ease;
+    }
+    .link-pill:hover .pill-arrow {
+      color: var(--color-primary);
+      transform: translate(2px, -2px);
+    }
+
+    /* Map */
+    .contact-map {
+      position: sticky;
+      top: 100px;
+    }
+    .map-frame {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      border: 1px solid var(--color-hairline);
+      border-radius: 6px;
+      overflow: hidden;
+      background: #ebe9e6;
+      box-shadow: var(--shadow-1);
+    }
+    .map-frame iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+      filter: grayscale(0.15) saturate(0.95);
+    }
+    .map-caption {
+      margin-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 11px;
+      color: var(--color-steel);
+      font-family: var(--font-mono);
+      letter-spacing: 0.04em;
+    }
+    .map-caption a {
+      color: var(--color-link-blue);
+    }
+    .map-caption a:hover {
+      color: var(--color-link-blue-pressed);
+      text-decoration: underline;
+    }
+
+    @media (max-width: 880px) {
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+      .contact-map { position: static; }
+      .map-frame { aspect-ratio: 16 / 11; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="wordmark">BEDDS Lab</a>
+    <nav class="nav-left">
+      <div class="nav-item">
+        <button class="nav-trigger">People <span class="caret">▾</span></button>
+        <div class="dropdown">
+          <a href="members.html">Members</a>
+          <a href="alumni.html">Alumni</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <button class="nav-trigger">Info <span class="caret">▾</span></button>
+        <div class="dropdown">
+          <a href="publications.html">Publications</a>
+          <a href="news.html">News</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page">
+    <h1 class="page-title">Contact</h1>
+
+    <section class="contact-grid">
+      <!-- ============================================================
+           Left column — contact details
+           ============================================================ -->
+      <div class="contact-info">
+
+        <div class="contact-row">
+          <span class="contact-label">Address</span>
+          <div class="contact-value">
+            Bldg 21, Rm 415 (office) · 416 &amp; 417 (lab)<br/>
+            College of Pharmacy, Seoul National University<br/>
+            1 Gwanak-ro, Gwanak-gu, Seoul 08826<br/>
+            Republic of Korea
+          </div>
+        </div>
+
+        <div class="contact-row">
+          <span class="contact-label">Phone</span>
+          <div class="contact-value">
+            <div class="contact-line">
+              <span class="contact-sub">Office</span>
+              <a href="tel:+82-2-880-9398" class="mono">+82-2-880-9398</a>
+            </div>
+            <div class="contact-line">
+              <span class="contact-sub">Lab</span>
+              <a href="tel:+82-2-880-9348" class="mono">+82-2-880-9348</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-row">
+          <span class="contact-label">Email</span>
+          <div class="contact-value">
+            <a href="mailto:lee.jy@snu.ac.kr" class="mono">lee.jy@snu.ac.kr</a>
+          </div>
+        </div>
+
+        <div class="contact-row">
+          <span class="contact-label">Elsewhere</span>
+          <div class="contact-links">
+            <a class="link-pill" href="https://snupharm.snu.ac.kr/snu__professor/%ec%9d%b4%ec%9e%ac%ec%98%81/" target="_blank" rel="noopener noreferrer">
+              <span>PI page · SNU College of Pharmacy</span>
+              <span class="pill-arrow">↗</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- ============================================================
+           Right column — Google Map
+           ============================================================ -->
+      <div class="contact-map">
+        <div class="map-frame">
+          <iframe
+            src="https://maps.google.com/maps?q=%EC%84%9C%EC%9A%B8%EB%8C%80%ED%95%99%EA%B5%90%20%EC%95%BD%ED%95%99%EB%8C%80%ED%95%99%2021%EB%8F%99&t=&z=17&ie=UTF8&iwloc=&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="BEDDS Lab on Google Maps"></iframe>
+        </div>
+        <div class="map-caption">
+          <span>Bldg 21 · SNU College of Pharmacy</span>
+          <a href="https://maps.app.goo.gl/BDjYcgRU4FdNBpWH7" target="_blank" rel="noopener noreferrer">Open in Google Maps ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

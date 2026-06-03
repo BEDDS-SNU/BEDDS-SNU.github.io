@@ -1,0 +1,290 @@
+/* ============================================================
+   SNU BDDS Lab — Design Tokens
+   Bioengineering & Drug Delivery System Lab
+   SNU College of Pharmacy
+   Visual language: Notion-inspired (purple primary, navy hero,
+   pastel feature cards, humanist-geometric Inter type)
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  /* ----- FONT FAMILIES -----
+     Notion Sans is proprietary; Inter is the closest open-source
+     match and Notion Sans itself derives from Inter. Flagged in README. */
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* ============================================================
+     COLORS
+     ============================================================ */
+
+  /* Primary — signature purple */
+  --color-primary: #5645d4;
+  --color-primary-pressed: #4534b3;
+  --color-primary-deep: #3a2a99;
+  --color-on-primary: #ffffff;
+
+  /* Brand navy — hero band, dark surfaces */
+  --color-brand-navy: #0a1530;
+  --color-brand-navy-deep: #070f24;
+  --color-brand-navy-mid: #1a2a52;
+
+  /* Link blue — inline links only (NOT primary CTA) */
+  --color-link-blue: #0075de;
+  --color-link-blue-pressed: #005bab;
+
+  /* Brand color spectrum — echoes live database properties */
+  --color-brand-orange: #dd5b00;
+  --color-brand-orange-deep: #793400;
+  --color-brand-pink: #ff64c8;
+  --color-brand-pink-deep: #a02e6d;
+  --color-brand-purple: #7b3ff2;
+  --color-brand-purple-300: #d6b6f6;
+  --color-brand-purple-800: #391c57;
+  --color-brand-teal: #2a9d99;
+  --color-brand-green: #1aae39;
+  --color-brand-yellow: #f5d75e;
+  --color-brand-brown: #523410;
+
+  /* Pastel card tints — feature card backgrounds */
+  --color-tint-peach: #ffe8d4;
+  --color-tint-rose: #fde0ec;
+  --color-tint-mint: #d9f3e1;
+  --color-tint-lavender: #e6e0f5;
+  --color-tint-sky: #dcecfa;
+  --color-tint-yellow: #fef7d6;
+  --color-tint-yellow-bold: #f9e79f;
+  --color-tint-cream: #f8f5e8;
+  --color-tint-gray: #f0eeec;
+
+  /* Surface */
+  --color-canvas: #ffffff;
+  --color-surface: #f6f5f4;
+  --color-surface-soft: #fafaf9;
+
+  /* Hairline / borders */
+  --color-hairline: #e5e3df;
+  --color-hairline-soft: #ede9e4;
+  --color-hairline-strong: #c8c4be;
+
+  /* Text */
+  --color-ink-deep: #000000;
+  --color-ink: #1a1a1a;
+  --color-charcoal: #37352f;       /* warm-charcoal body emphasis */
+  --color-slate: #5d5b54;
+  --color-steel: #787671;
+  --color-stone: #a4a097;
+  --color-muted: #bbb8b1;
+  --color-on-dark: #ffffff;
+  --color-on-dark-muted: #a4a097;
+
+  /* Semantic */
+  --color-success: #1aae39;
+  --color-warning: #dd5b00;
+  --color-error: #e03131;
+
+  /* ============================================================
+     SEMANTIC TEXT/SURFACE ALIASES
+     ============================================================ */
+  --fg-1: var(--color-ink);          /* primary text */
+  --fg-2: var(--color-charcoal);     /* body emphasis */
+  --fg-3: var(--color-slate);        /* secondary */
+  --fg-4: var(--color-steel);        /* tertiary */
+  --fg-muted: var(--color-stone);
+  --fg-on-dark: var(--color-on-dark);
+  --bg-1: var(--color-canvas);
+  --bg-2: var(--color-surface);
+  --bg-3: var(--color-surface-soft);
+  --border-1: var(--color-hairline);
+  --border-2: var(--color-hairline-soft);
+  --border-strong: var(--color-hairline-strong);
+
+  /* ============================================================
+     SPACING (4px base, 8px primary increment)
+     ============================================================ */
+  --space-xxs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 20px;
+  --space-xl: 24px;
+  --space-xxl: 32px;
+  --space-xxxl: 40px;
+  --space-section-sm: 48px;
+  --space-section: 64px;
+  --space-section-lg: 96px;
+  --space-hero: 120px;
+
+  /* ============================================================
+     RADII
+     ============================================================ */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 8px;     /* buttons, inputs */
+  --radius-lg: 12px;    /* cards */
+  --radius-xl: 16px;
+  --radius-xxl: 20px;
+  --radius-xxxl: 24px;
+  --radius-full: 9999px;
+
+  /* ============================================================
+     ELEVATION
+     ============================================================ */
+  --shadow-1: rgba(15, 15, 15, 0.04) 0px 1px 2px 0px;
+  --shadow-2: rgba(15, 15, 15, 0.08) 0px 4px 12px 0px;
+  --shadow-3: rgba(15, 15, 15, 0.20) 0px 24px 48px -8px;  /* hero mockup */
+  --shadow-4: rgba(15, 15, 15, 0.16) 0px 16px 48px -8px;  /* modals */
+
+  /* ============================================================
+     TYPE SCALE — Notion-inspired hierarchy
+     ============================================================ */
+  --type-hero-size: 80px;
+  --type-hero-lh: 1.05;
+  --type-hero-ls: -2px;
+
+  --type-display-size: 56px;
+  --type-display-lh: 1.10;
+  --type-display-ls: -1px;
+
+  --type-h1-size: 48px;
+  --type-h1-lh: 1.15;
+  --type-h1-ls: -0.5px;
+
+  --type-h2-size: 36px;
+  --type-h2-lh: 1.20;
+  --type-h2-ls: -0.5px;
+
+  --type-h3-size: 28px;
+  --type-h3-lh: 1.25;
+
+  --type-h4-size: 22px;
+  --type-h4-lh: 1.30;
+
+  --type-h5-size: 18px;
+  --type-h5-lh: 1.40;
+
+  --type-subtitle-size: 18px;
+  --type-subtitle-lh: 1.50;
+
+  --type-body-size: 16px;
+  --type-body-lh: 1.55;
+
+  --type-body-sm-size: 14px;
+  --type-body-sm-lh: 1.50;
+
+  --type-caption-size: 13px;
+  --type-caption-lh: 1.40;
+
+  --type-micro-size: 12px;
+  --type-micro-lh: 1.40;
+
+  --type-button-size: 14px;
+  --type-button-lh: 1.30;
+}
+
+/* ============================================================
+   ELEMENT DEFAULTS
+   ============================================================ */
+html, body {
+  font-family: var(--font-sans);
+  color: var(--color-ink);
+  background: var(--color-canvas);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-feature-settings: "ss01", "cv11";
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-sans);
+  color: var(--color-ink);
+  font-weight: 600;
+  margin: 0;
+}
+
+.t-hero {
+  font-size: var(--type-hero-size);
+  line-height: var(--type-hero-lh);
+  letter-spacing: var(--type-hero-ls);
+  font-weight: 600;
+}
+.t-display {
+  font-size: var(--type-display-size);
+  line-height: var(--type-display-lh);
+  letter-spacing: var(--type-display-ls);
+  font-weight: 600;
+}
+.t-h1 {
+  font-size: var(--type-h1-size);
+  line-height: var(--type-h1-lh);
+  letter-spacing: var(--type-h1-ls);
+  font-weight: 600;
+}
+.t-h2 {
+  font-size: var(--type-h2-size);
+  line-height: var(--type-h2-lh);
+  letter-spacing: var(--type-h2-ls);
+  font-weight: 600;
+}
+.t-h3 {
+  font-size: var(--type-h3-size);
+  line-height: var(--type-h3-lh);
+  font-weight: 600;
+}
+.t-h4 {
+  font-size: var(--type-h4-size);
+  line-height: var(--type-h4-lh);
+  font-weight: 600;
+}
+.t-h5 {
+  font-size: var(--type-h5-size);
+  line-height: var(--type-h5-lh);
+  font-weight: 600;
+}
+.t-subtitle {
+  font-size: var(--type-subtitle-size);
+  line-height: var(--type-subtitle-lh);
+  font-weight: 400;
+}
+.t-body {
+  font-size: var(--type-body-size);
+  line-height: var(--type-body-lh);
+  font-weight: 400;
+}
+.t-body-medium {
+  font-size: var(--type-body-size);
+  line-height: var(--type-body-lh);
+  font-weight: 500;
+}
+.t-body-sm {
+  font-size: var(--type-body-sm-size);
+  line-height: var(--type-body-sm-lh);
+  font-weight: 400;
+}
+.t-body-sm-medium {
+  font-size: var(--type-body-sm-size);
+  line-height: var(--type-body-sm-lh);
+  font-weight: 500;
+}
+.t-caption {
+  font-size: var(--type-caption-size);
+  line-height: var(--type-caption-lh);
+  font-weight: 400;
+}
+.t-caption-bold {
+  font-size: var(--type-caption-size);
+  line-height: var(--type-caption-lh);
+  font-weight: 600;
+}
+.t-micro {
+  font-size: var(--type-micro-size);
+  line-height: var(--type-micro-lh);
+  font-weight: 500;
+}
+.t-micro-uppercase {
+  font-size: 11px;
+  line-height: 1.40;
+  letter-spacing: 1px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
